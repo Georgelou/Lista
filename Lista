@@ -107,7 +107,7 @@ http://104.129.12.146:18080/stream/tnt.ts
 #EXTINF:-1 tvg-id="MX | FOX SPORTS" tvg-name="MX | FOX SPORTS PREMIUM" tvg-logo="" group-title="EVENTOS", 1034.1 | EVENTO TBS 
 http://104.129.12.146:18080/stream/tbs.ts
 #EXTINF:-1 tvg-id="MX | AZTECA 1" tvg-name="MX | bein sports" tvg-logo="" group-title="DEPORTES", 1034.1 | BEIN SPORTS
-http://181.78.106.127:9000/play/ca039
+http://45.185.163.75:8000/play/a0hf
 #EXTINF:-1 tvg-id="MX | AZTECA 1" tvg-name="MX | bein sports" tvg-logo="" group-title="EVENTOS", 1034.2 | PPV + SPORTS
 http://200.24.131.229:18080/play/a0bh
 #EXTINF:-1 tvg-id="MX | ecdf" tvg-name="MX | bein sports" tvg-logo="https://static.elcanaldelfutbol.com/static/images/logo_mobile_ORIGINAL.png" group-title="DEPORTES", 1034.3 | ecdf
