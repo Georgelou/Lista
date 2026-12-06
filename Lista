@@ -26,11 +26,7 @@ http://45.239.49.157:8000/play/a0jb
 
 #EXTM3U url-tvg="https://www.open-epg.com/files/mexico2.xml.gz"
 #EXTINF:-1 tvg-logo="" group-title="EVENTOS", dspors 2
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=010b4fa338184f52a712121ad62ae9b4:e310bad2a570b60f7799e2aa0fb33a71
-https://prope79d3g55.airspace-cdn.cbsivideo.com/out/v1/faa5cf8cb19e4de99417df05a463f9d5/manifest.mpd
-
+http://45.188.229.33:8000/play/a1ix
 
 #EXTM3U url-tvg="https://www.open-epg.com/files/mexico2.xml.gz"
 #EXTINF:-1 tvg-logo="" group-title="EVENTOS", dspors +
@@ -45,7 +41,7 @@ https://prope9660ag6.airspace-cdn.cbsivideo.com/out/v1/a634dbd5b8474f38b38a8ce37
 http://179.1.199.50:9000/play/a05t
 #EXTM3U url-tvg="https://www.open-epg.com/files/mexico2.xml.gz"
 #EXTINF:-1 tvg-logo="" group-title="EVENTOS", ESPN PREMIUM 
-http://45.134.141.161:2200/ARG/ESPN_Premium_Argentina_HD/tracks-v1a1/mono.m3u8
+http://38.210.3.64:8090/play/a0ke
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/s1yPj71/worldtv2.png" group-title="EVENTOS", Golden
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=
@@ -533,11 +529,11 @@ https://ztnr.rtve.es/ztnr/1694255.m3u8
 https://fashs043.cloudycdn.services/scte/africa/playlist.m3u8
 
 #EXTINF:-1 tvg-id="PE | F1" tvg-name="PE | Sanjuanera TV" tvg-logo="" group-title="DEPORTES", 24 | ESPN PREMIUN
-http://38.210.3.64:8090/play/a0ke/index.m3u8
-#EXTINF:-1 tvg-id="USA | D SPORTS" tvg-name="USA | D SPORTS" tvg-logo="" group-title="DEPORTES", 120.1 | D SPORTS 177
-http://177.10.184.193:8000/play/a0fc/index.m3u8
+http://179.1.87.75:8098/play/a0ts
+#EXTINF:-1 tvg-id="USA | D SPORTS" tvg-name="USA | D SPORTS" tvg-logo="" group-title="DEPORTES", 120.1 | D SPORTS 179
+http://179.1.87.75:8098/play/a0uy
 #EXTINF:-1 tvg-id="USA | D SPORTS" tvg-name="USA | D SPORTS" tvg-logo="" group-title="DEPORTES", 120.1 | D SPORTS 200
-http://200.60.124.20:29000/play/a081/index.m3u8
+http://45.188.229.33:8000/play/a1iw
 #EXTINF:-1 tvg-id="USA | D SPORTS" tvg-name="USA | D SPORTS" tvg-logo="" group-title="DEPORTES", 120.1.1 | D SPORTS 
 http://138.204.12.14:40000/play/a0at/index.m3u8
 #EXTINF:-1 tvg-id="USA | D SPORTS2" tvg-name="USA | D SPORTS2" tvg-logo="" group-title="DEPORTES", 120.2 | D SPORTS 2 
@@ -574,13 +570,13 @@ https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26
 #EXTINF:-1 tvg-id="USA | beIN Sports Xtra ñ" tvg-name="USA | beIN Sports Xtra ñ" tvg-logo="https://beinxtraespanol.com/images/logo-bein-sport-xtra-espanol-plain.png" group-title="DEPORTES", 129.1 | beIN Sports 
 http://104.238.222.251:8989/158817_.m3u8
 #EXTINF:-1 tvg-id="PE | FOX SPORTS" tvg-name="PE | FOX SPORTS" tvg-logo="https://raw.githubusercontent.com/inspirationlinks/m3u/refs/heads/live/LogosTv/FoxSportsARYel.webp" group-title="DEPORTES", 49 | FOX SPORTS || DEPORTES 
-http://201.217.246.42:44310/Live/b10474c9b1ba4a0986b574d1211c065b/local-91.playlist.m3u8
+http://45.188.229.33:8000/play/a1dh
 #EXTINF:-1 tvg-id="PE | FOX SPORTS" tvg-name="PE | FOX SPORTS" tvg-logo="https://raw.githubusercontent.com/inspirationlinks/m3u/refs/heads/live/LogosTv/FoxSportsARYel.webp" group-title="DEPORTES", 49 | FOX SPORTS MX || DEPORTES 
 http://45.189.151.7:8000/play/a06m/index.m3u8
 #EXTINF:-1 tvg-id="MX | FOX SPORTS" tvg-name="MX | FOX SPORTS" tvg-logo="https://i.ibb.co/m9Hm3BJ/fs-mx.png" group-title="DEPORTES", 49.1 | FOX SPORTS  || DEPORTES 
 http://200.60.124.20:29000/play/a0j9/index.m3u8
 #EXTINF:-1 tvg-id="PE | FOX SPORTS 2" tvg-name="PE | FOX SPORTS 2" tvg-logo="https://raw.githubusercontent.com/inspirationlinks/m3u/refs/heads/live/LogosTv/FoxSport2AR.webp" group-title="DEPORTES", 50 | FOX SPORTS 2 || DEPORTES 
-http://200.60.124.20:29000/play/a0m5/index.m3u8
+http://45.188.229.33:8000/play/a1b1
 #EXTINF:-1 tvg-id="MX | FOX SPORTS 2" tvg-name="MX | FOX SPORTS 2" tvg-logo="https://i.ibb.co/9nRjqkY/fs2-mx.png" group-title="DEPORTES", 50.1 | FOX SPORTS 2 || MEXICO 
 http://200.115.120.1:8000/play/ca126
 #EXTINF:-1 tvg-id="PE | FOX SPORTS 3" tvg-name="PE | FOX SPORTS 3" tvg-logo="https://raw.githubusercontent.com/inspirationlinks/m3u/refs/heads/live/LogosTv/FoxSports3AR.webp" group-title="DEPORTES", 51 | FOX SPORTS 3|| DEPORTES 
