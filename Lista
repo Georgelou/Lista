@@ -269,7 +269,7 @@ http://45.166.93.74:4444/play/a11e/index.m3u8
 http://160.20.165.246:8000/play/a012/index.m3u8
 
 #EXTINF:-1 tvg-id="PE | A&E" tvg-name="PE | A&E" tvg-logo="https://raw.githubusercontent.com/jsosao/Bics/main/picons/mx_a&e.png" group-title="PELICULAS Y SERIES", 38 | A&E 190
-http://190.61.114.186:8000/play/a040/index.m3u8
+http://190.60.37.154:45000/play/a03j/index.m3u8
 #EXTINF:-1 tvg-id="PE | A&E" tvg-name="PE | A&E" tvg-logo="https://raw.githubusercontent.com/jsosao/Bics/main/picons/mx_a&e.png" group-title="PELICULAS Y SERIES", 38 | A&E 179
 http://179.1.87.75:8098/play/a0ud/index.m3u8
 #EXTINF:-1 tvg-id="PE | AMC" tvg-name="PE | AMC" tvg-logo="https://raw.githubusercontent.com/jsosao/Bics/main/picons/us_amc_network.png" group-title="PELICULAS Y SERIES", 39 | AMC 179
@@ -277,17 +277,19 @@ http://179.1.87.75:8098/play/a0um
 #EXTINF:-1 tvg-id="PE | AMC" tvg-name="PE | AMC" tvg-logo="https://raw.githubusercontent.com/jsosao/Bics/main/picons/us_amc_network.png" group-title="PELICULAS Y SERIES", 39.1 | AMC 190
 http://190.61.114.186:8000/play/a020/index.m3u8
 #EXTINF:-1 tvg-id="PE | AXN" tvg-name="PE | AXN" tvg-logo="https://raw.githubusercontent.com/jsosao/Bics/main/picons/mx_axn.png" group-title="PELICULAS Y SERIES", 40 | AXN 190
-http://190.61.114.186:8000/play/a041/index.m3u8
+http://190.60.37.154:45000/play/a04n/index.m3u8
 #EXTINF:-1 tvg-id="PE | AXN" tvg-name="PE | AXN" tvg-logo="https://raw.githubusercontent.com/jsosao/Bics/main/picons/mx_axn.png" group-title="PELICULAS Y SERIES", 40.1 | AXN 190.60
 http://190.60.37.154:45000/play/a04n/index.m3u8
 #EXTINF:-1 tvg-id="PE | CINECANAL" tvg-name="PE | CINECANAL" tvg-logo="" group-title="PELICULAS Y SERIES", 41 | CINECANAL 179
-http://179.1.87.75:8098/play/a0dn/index.m3u8
+http://190.60.37.154:45000/play/a02u/index.m3u8
 #EXTINF:-1 tvg-id="PE | CINECANAL" tvg-name="PE | CINECANAL" tvg-logo="" group-title="PELICULAS Y SERIES", 41.1 | CINECANAL 190.60
 http://190.60.37.154:45000/play/a02u/index.m3u8
+#EXTINF:-1 tvg-id="PE | CINECANAL" tvg-name="PE | CINECANAL" tvg-logo="" group-title="PELICULAS Y SERIES", 41.1 | CINECANAL 190.60
+http://179.1.87.75:8098/play/a0dn/index.m3u8
 #EXTINF:-1 tvg-id="PE | CINEMAX" tvg-name="PE | CINEMAX" tvg-logo="" group-title="PELICULAS Y SERIES", 42 | CINEMAX 181
 http://181.78.23.26:45000/play/a02y
 #EXTINF:-1 tvg-id="PE | CINEMAX" tvg-name="PE | CINEMAX" tvg-logo="" group-title="PELICULAS Y SERIES", 42.1 | CINEMAX 138
-http://138.204.12.14:40000/play/a0oo/index.m3u8
+http://190.60.37.154:45000/play/a04l/index.m3u8
 #EXTINF:-1 tvg-id="PE | CINEMAX" tvg-name="PE | CINEMAX" tvg-logo="" group-title="PELICULAS Y SERIES", 42.2 | CINEMAX Centro 190.60
 http://190.60.37.154:45000/play/a04l/index.m3u8
 #EXTINF:-1 tvg-id="PE | DHE" tvg-name="PE | DHE" tvg-logo="https://raw.githubusercontent.com/jsosao/Bics/main/picons/no_logo.png" group-title="PELICULAS Y SERIES", 43 | DHE 179
@@ -295,10 +297,11 @@ http://179.1.87.75:8098/play/a0tr/index.m3u8
 #EXTINF:-1 tvg-id="PE | DE PELÍCULA" tvg-name="CR | DE PELICULA" tvg-logo="" group-title="PELICULAS Y SERIES", 93 | DE PELÍCULA 190.60
 http://190.60.37.154:45000/play/a01y/index.m3u8
 #EXTINF:-1 tvg-id="PE | FX " tvg-name="PE | FX" tvg-logo="https://raw.githubusercontent.com/jsosao/Bics/main/picons/us_fx.png" group-title="PELICULAS Y SERIES", 44 | FX 179
+http://190.60.37.154:45000/play/a05e/index.m3u8
+#EXTINF:-1 tvg-id="PE | FX " tvg-name="PE | FX" tvg-logo="https://raw.githubusercontent.com/jsosao/Bics/main/picons/us_fx.png" group-title="PELICULAS Y SERIES", 44 | FX 190.60
 http://179.1.87.75:8098/play/a0hc/index.m3u8
 #EXTINF:-1 tvg-id="PE | FX " tvg-name="PE | FX" tvg-logo="https://raw.githubusercontent.com/jsosao/Bics/main/picons/us_fx.png" group-title="PELICULAS Y SERIES", 44 | FX 190.60
 http://190.60.37.154:45000/play/a05e/index.m3u8
-
 #EXTINF:-1 tvg-id="PE | GOLDEN" tvg-name="PE | GOLDEN" tvg-logo="https://imagenes.gatotv.com/logos/canales/golden-mediano.png" group-title="PELICULAS Y SERIES", 45 | GOLDEN 190.61
 http://190.61.114.186:8000/play/a008/index.m3u8
 #EXTINF:-1 tvg-id="PE | GOLDEN" tvg-name="PE | GOLDEN" tvg-logo="https://imagenes.gatotv.com/logos/canales/golden-mediano.png" group-title="PELICULAS Y SERIES", 45.1 | GOLDEN 181
@@ -352,9 +355,9 @@ http://38.134.250.110:8000/play/a02e/index.m3u8
 #EXTINF:-1 tvg-id="USA | SPACE" tvg-name="USA | SPACE" tvg-logo="" group-title="PELICULAS Y SERIES", 87 | SPACE 205
 http://193.254.245.162/SPACE/index.m3u8
 #EXTINF:-1 tvg-id="USA | SPACE" tvg-name="USA | SPACE" tvg-logo="" group-title="PELICULAS Y SERIES", 87.1 | SPACE 46.160
-http://45.160.12.200:8008/play/119
+http://190.60.37.154:45000/play/a04o/index.m3u8
 #EXTINF:-1 tvg-id="USA | SONY" tvg-name="USA | SONY" tvg-logo="" group-title="PELICULAS Y SERIES", 88 | SONY 45.160
-http://45.160.12.200:8008/play/085
+http://190.60.37.154:45000/play/a04m/index.m3u8
 #EXTINF:-1 tvg-id="USA | Sony Channel" tvg-name="USA | Sony Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/120px-Sony_Channel_Logo.png" group-title="PELICULAS Y SERIES", 70 | Sony Channel 45.160
 http://45.160.12.200:8008/play/154
 #EXTINF:-1 tvg-id="USA | Sony Channel" tvg-name="USA | Sony Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/120px-Sony_Channel_Logo.png" group-title="PELICULAS Y SERIES", 70.1 | Sony Channel 190.105
@@ -367,11 +370,11 @@ http://190.60.37.154:45000/play/a02y/index.m3u8
 http://181.78.12.119:16123/play/ch07/index.m3u8
 
 #EXTINF:-1 tvg-id="USA | UNIVERSAL STUDIO" tvg-name="USA | UNIVERSAL STUDIO" tvg-logo="" group-title="PELICULAS Y SERIES", 90 | UNIVERSAL STUDIO 45.160
-http://45.160.12.200:8008/play/098
+http://190.60.37.154:45000/play/a038/index.m3u8
 #EXTINF:-1 tvg-id="USA | UNIVERSAL STUDIO" tvg-name="USA | UNIVERSAL STUDIO" tvg-logo="" group-title="PELICULAS Y SERIES", 90.1 | UNIVERSAL STUDIO 190.60
 http://190.60.37.154:45000/play/a038/index.m3u8
 #EXTINF:-1 tvg-id="USA | TNT" tvg-name="USA | TNT" tvg-logo="https://cdn.mitvstatic.com/channels/pe_tnt_m.png" group-title="PELICULAS Y SERIES", 91 | TNT 205
-http://205.235.6.9:8000/play/a001/index.m3u8?hls
+http://190.60.37.154:45000/play/a031/index.m3u8
 #EXTINF:-1 tvg-id="USA | TNT" tvg-name="USA | TNT" tvg-logo="https://cdn.mitvstatic.com/channels/pe_tnt_m.png" group-title="PELICULAS Y SERIES", 91.1 | TNT 45.166
 http://45.166.93.74:4444/play/a1e6/index.m3u8
 #EXTINF:-1 tvg-id="USA | TNT" tvg-name="USA | TNT" tvg-logo="https://cdn.mitvstatic.com/channels/pe_tnt_m.png" group-title="PELICULAS Y SERIES", 91.2 | TNT E 190.60
@@ -393,11 +396,11 @@ http://45.166.93.74:4444/play/a1fb/index.m3u8
 #EXTINF:-1 tvg-id="USA | Cinelife" tvg-name="USA | Cinelife" tvg-logo="https://cinelife.com/wp-content/uploads/2020/04/cinelife_logo.png" group-title="PELICULAS Y SERIES", 71 | Cinelife
 https://magnolia-cinelife.amagi.tv/amRdirect/did=&gdpr=&lat=&lon=&us_privacy=&consent=&dnt=/hls/amagi_hls_data_magnoliaA-cinelife-oando/CDN/playlist.m3u8
 #EXTINF:-1 tvg-id="USA | TCM" tvg-name="USA | TCM" tvg-logo="https://cdn.mitvstatic.com/channels/pe_tcm_m.png" group-title="PELICULAS Y SERIES", En prueba | TCM
-http://190.52.105.146:8000/play/a0k4/index.m3u8
+http://190.60.37.154:45000/play/a02z/index.m3u8
 #EXTINF:-1 tvg-id="USA | USA Network" tvg-name="USA | USA Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/150px-USA_Network_logo_%282016%29.svg.png" group-title="PELICULAS Y SERIES", 72 | USA Network
 http://45.166.93.74:4444/play/a1fb/index.m3u8
 #EXTINF:-1 tvg-id="USA | Warner Channel" tvg-name="USA | Warner Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/125px-Warner2018LA.png" group-title="PELICULAS Y SERIES", 73 | Warner Channel 45.166
-http://45.160.12.200:8008/play/081
+http://190.60.37.154:45000/play/a03e/index.m3u8
 #EXTINF:-1 tvg-id="USA | Warner Channel" tvg-name="USA | Warner Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/125px-Warner2018LA.png" group-title="PELICULAS Y SERIES", 73.1 | Warner Channel 45.160
 http://205.235.6.9:8000/play/a003/index.m3u8?hls
 #EXTINF:-1 tvg-id="USA | Clover Channel" tvg-name="USA | Clover Channel" tvg-logo="https://digitaltv.prensariozone.com/wp-content/uploads/2022/01/Captura-de-pantalla-2022-01-13-171716.png" group-title="PELICULAS Y SERIES", 76 | Clover Channel
