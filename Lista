@@ -273,13 +273,15 @@ http://190.60.37.154:45000/play/a03j/index.m3u8
 #EXTINF:-1 tvg-id="PE | A&E" tvg-name="PE | A&E" tvg-logo="https://raw.githubusercontent.com/jsosao/Bics/main/picons/mx_a&e.png" group-title="PELICULAS Y SERIES", 38 | A&E 179
 http://179.1.87.75:8098/play/a0ud/index.m3u8
 #EXTINF:-1 tvg-id="PE | AMC" tvg-name="PE | AMC" tvg-logo="https://raw.githubusercontent.com/jsosao/Bics/main/picons/us_amc_network.png" group-title="PELICULAS Y SERIES", 39 | AMC 179
+http://181.224.255.210:8001/play/a0f7/index.m3u8
+#EXTINF:-1 tvg-id="PE | AMC" tvg-name="PE | AMC" tvg-logo="https://raw.githubusercontent.com/jsosao/Bics/main/picons/us_amc_network.png" group-title="PELICULAS Y SERIES", 39.1 | AMC 190
 http://179.1.87.75:8098/play/a0um
 #EXTINF:-1 tvg-id="PE | AMC" tvg-name="PE | AMC" tvg-logo="https://raw.githubusercontent.com/jsosao/Bics/main/picons/us_amc_network.png" group-title="PELICULAS Y SERIES", 39.1 | AMC 190
-http://190.61.114.186:8000/play/a020/index.m3u8
+http://190.60.60.114:8000/play/a04b/index.m3u8
 #EXTINF:-1 tvg-id="PE | AXN" tvg-name="PE | AXN" tvg-logo="https://raw.githubusercontent.com/jsosao/Bics/main/picons/mx_axn.png" group-title="PELICULAS Y SERIES", 40 | AXN 190
 http://190.60.37.154:45000/play/a04n/index.m3u8
 #EXTINF:-1 tvg-id="PE | AXN" tvg-name="PE | AXN" tvg-logo="https://raw.githubusercontent.com/jsosao/Bics/main/picons/mx_axn.png" group-title="PELICULAS Y SERIES", 40.1 | AXN 190.60
-http://190.60.37.154:45000/play/a04n/index.m3u8
+http://181.224.255.210:8001/play/a0m8/index.m3u8
 #EXTINF:-1 tvg-id="PE | CINECANAL" tvg-name="PE | CINECANAL" tvg-logo="" group-title="PELICULAS Y SERIES", 41 | CINECANAL 179
 http://190.60.37.154:45000/play/a02u/index.m3u8
 #EXTINF:-1 tvg-id="PE | CINECANAL" tvg-name="PE | CINECANAL" tvg-logo="" group-title="PELICULAS Y SERIES", 41.1 | CINECANAL 190.60
@@ -325,9 +327,11 @@ http://45.186.106.207:8000/play/a07m
 #EXTINF:-1 tvg-id="USA | HBO " tvg-name="USA | HBO " tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/hbo_hd_latinoamerica-mediano.png" group-title="PELICULAS Y SERIES", 82 | HBO 45.186
 http://181.209.38.115:8000/play/a022/index.m3u8
 #EXTINF:-1 tvg-id="USA | HBO 2" tvg-name="USA | HBO 2" tvg-logo="https://cdn.mitvstatic.com/channels/ea714e3b-6ef4-46da-87e9-71eb71141a09_m.jpg" group-title="PELICULAS Y SERIES", 82.1 | HBO 2
+http://181.224.255.210:8001/play/a0sv/index.m3u8
+#EXTINF:-1 tvg-id="USA | HBO 2" tvg-name="USA | HBO 2" tvg-logo="https://cdn.mitvstatic.com/channels/ea714e3b-6ef4-46da-87e9-71eb71141a09_m.jpg" group-title="PELICULAS Y SERIES", 82.1 | HBO 2
 http://181.209.38.115:8000/play/a01k/index.m3u8
 #EXTINF:-1 tvg-id="USA | HBO +" tvg-name="USA | HBO +" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/hbo_plus_oeste-mediano.png" group-title="PELICULAS Y SERIES", 82.2 | HBO + 179
-http://179.1.87.75:8098/play/a0ef/index.m3u8
+http://181.224.255.210:8001/play/a0qz/index.m3u8
 #EXTINF:-1 tvg-id="USA | HBO +" tvg-name="USA | HBO +" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/hbo_plus_oeste-mediano.png" group-title="PELICULAS Y SERIES", 82.2 | HBO + 45.160
 http://45.160.12.200:8008/play/019/index.m3u8
 #EXTINF:-1 tvg-id="USA | HBO Family" tvg-name="USA | HBO Family" tvg-logo="https://cdn.mitvstatic.com/channels/ar_hbo-family_m.png" group-title="PELICULAS Y SERIES", 83 | HBO Family 45.160
@@ -339,13 +343,15 @@ http://181.209.38.115:8000/play/a03d/index.m3u8
 #EXTINF:-1 tvg-id="USA | HBO MUNDI" tvg-name="USA | HBO MUNDI" tvg-logo="" group-title="PELICULAS Y SERIES", 83.1 | HBO MUNDI 45.160
 http://181.209.38.115:8000/play/a027/index.m3u8
 #EXTINF:-1 tvg-id="USA | HBO POP" tvg-name="USA | HBO POP" tvg-logo="" group-title="PELICULAS Y SERIES", 83.2 | HBO POP 45.160
-http://45.160.12.200:8008/play/128/index.m3u8
+http://181.224.255.210:8001/play/a0on/index.m3u8
 #EXTINF:-1 tvg-id="USA | HBO POP" tvg-name="USA | HBO POP" tvg-logo="" group-title="PELICULAS Y SERIES", 83.2 | HBO POP 45.181
 http://179.1.87.75:8098/play/a0tk/index.m3u8
 #EXTINF:-1 tvg-id="USA | HBO XTREME" tvg-name="USA | HBO XTREME" tvg-logo="" group-title="PELICULAS Y SERIES", 83.3 | HBO XTREME 45.160
+http://181.224.255.210:8001/play/a0nw/index.m3u8
+#EXTINF:-1 tvg-id="USA | HBO XTREME" tvg-name="USA | HBO XTREME" tvg-logo="" group-title="PELICULAS Y SERIES", 83.3 | HBO XTREME 45.160
 http://179.1.87.75:8098/play/a0tu/index.m3u8
 #EXTINF:-1 tvg-id="USA | HBO SIGNATURE" tvg-name="USA | HBO SGNATURE" tvg-logo="" group-title="PELICULAS Y SERIES", 83.3 | HBO SIGNATURE 45.160
-http://45.160.12.200:8008/play/a03z/index.m3u8
+http://181.224.255.210:8001/play/a0re/index.m3u8
 #EXTINF:-1 tvg-id="USA | MULTICINEMA" tvg-name="USA | MULTICINEMA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/MC_logo_2022.png/150px-MC_logo_2022.png" group-title="PELICULAS Y SERIES", 84 | MULTICINEMA 181.78
 http://181.78.192.238:8000/play/a2cs
 #EXTINF:-1 tvg-id="MX | Canal MC" tvg-name="MX | Canal MC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/MC_logo_2022.png/150px-MC_logo_2022.png" group-title="PELICULAS Y SERIES", 84.1 | Canal MC 190.105
@@ -366,6 +372,10 @@ http://190.60.37.154:45000/play/a04m/index.m3u8
 http://179.1.87.75:8098/play/a0u9/index.m3u8
 #EXTINF:-1 tvg-id="USA | Sony Channel" tvg-name="USA | Sony Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/120px-Sony_Channel_Logo.png" group-title="PELICULAS Y SERIES", 70.1 | Sony Channel 190.105
 http://179.1.87.75:8098/play/a0h9/index.m3u8
+#EXTINF:-1 tvg-id="USA | Sony Channel" tvg-name="USA | Sony Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/120px-Sony_Channel_Logo.png" group-title="PELICULAS Y SERIES", 70.1 | Sony Channel 190.105
+http://181.224.255.210:8001/play/a0oc/index.m3u8
+#EXTINF:-1 tvg-id="PE | SONY" tvg-name="PE | SONY" tvg-logo="" group-title="PELICULAS Y SERIES", 78 | SONY
+http://190.60.60.114:8000/play/a02q/index.m3u8
 #EXTINF:-1 tvg-id="USA | Star Channel" tvg-name="USA | Star Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/150px-Star_Channel_2020.svg.png" group-title="PELICULAS Y SERIES", 89 | Star Channel 45.160
 http://179.1.87.75:8098/play/a0dt/index.m3u8
 #EXTINF:-1 tvg-id="USA | Star Channel" tvg-name="USA | Star Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/150px-Star_Channel_2020.svg.png" group-title="PELICULAS Y SERIES", 89.1 | Star Channel 190.60
@@ -414,8 +424,6 @@ http://181.209.38.115:8000/play/a01h/index.m3u8
 http://160.20.165.246:8000/play/a006/index.m3u8
 #EXTINF:-1 tvg-id="USA | Universal TV" tvg-name="USA | Universal TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/167px-Universal_TV_logo.svg.png" group-title="PELICULAS Y SERIES", 77 | Universal TV
 http://160.20.165.246:8000/play/a01d/index.m3u8
-#EXTINF:-1 tvg-id="PE | SONY" tvg-name="PE | SONY" tvg-logo="" group-title="PELICULAS Y SERIES", 78 | SONY
-http://190.52.105.146:8000/play/a0lh/index.m3u8
 #EXTINF:-1 tvg-id="CO | Cinema +" tvg-name="CO | Cinema +" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqVgKgoMnvikMau7Cg9jsbFWr99Qe7Zl11Aw&s" group-title="PELICULAS Y SERIES", 79 | Cinema +
 https://byecableiptvnew3.ddns.net/ENVIVOCINEMA/index.m3u8
 
