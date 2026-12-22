@@ -212,8 +212,8 @@ http://45.5.117.57:8999/play/a01k/index.m3u8
 http://181.224.255.210:8001/play/a0q3/index.m3u8
 #EXTINF:-1 tvg-id="PE | Delta TV" tvg-name="PE | Delta TV" tvg-logo="" group-title="ENTRETENIMIENTO", 36 | UNIVERSO 
 http://vocotv.pro:80/gast/gast/268857
-#EXTINF:-1 tvg-id="PE | Radio TV Juanjui" tvg-name="PE | Radio TV Juanjui" tvg-logo="" group-title="ENTRETENIMIENTO", 37 | ANIMAL PLANET
-http://190.104.67.142:234/play/a0ok/index.m3u8
+#EXTINF:-1 tvg-id="PE | ANIMAL PLANET" tvg-name="PE | Radio TV Juanjui" tvg-logo="" group-title="ENTRETENIMIENTO", 37 | ANIMAL PLANET
+http://179.1.199.50:9000/play/a07x/index.m3u8
 
 
 
@@ -470,14 +470,18 @@ http://190.60.42.86:8000/play/a03b/index.m3u8
 http://190.60.42.86:8000/play/a03d/index.m3u8
 
 
+#EXTINF:-1 tvg-id="PE | BABY TV " tvg-name="PE | BABY TV" tvg-logo="" group-title="INFANTILES", 88 | Baby tv
+http://179.1.199.50:9000/play/a08a/index.m3u8
 #EXTINF:-1 tvg-id="PE | DISNEY CHANNEL " tvg-name="PE | DISNEY CHANNEL" tvg-logo="" group-title="INFANTILES", 89 | DISNEY CHANNEL
-http://38.7.101.90:8000/play/a1np/index.m3u8
+http://179.1.199.50:9000/play/a05y/index.m3u8
 #EXTINF:-1 tvg-id="USA | Cartoon Network" tvg-name="USA | Cartoon Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/250px-Cartoon_Network_2010_logo.svg.png" group-title="INFANTILES", 90 | Cartoon Network
-http://45.166.93.74:4444/play/a0c0/index.m3u8
+http://179.1.199.50:9000/play/a08b/index.m3u8
+#EXTINF:-1 tvg-id="USA | Cartoon Network" tvg-name="USA | Cartoon Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/250px-Cartoon_Network_2010_logo.svg.png" group-title="INFANTILES", 90 | Cartoon Network
+http://45.186.106.194:9999/play/a017/index.m3u8
 #EXTINF:-1 tvg-id="USA | Cartoonito" tvg-name="USA | Cartoonito" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/330px-Cartoonito_-_Logo_2021.svg.png" group-title="INFANTILES", 91 | Cartoonito
-http://205.235.6.9:8000/play/a002/index.m3u8?hls
+http://179.1.199.50:9000/play/a05r/index.m3u8
 #EXTINF:-1 tvg-id="USA | Cartoonito" tvg-name="USA | Cartoonito" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/330px-Cartoonito_-_Logo_2021.svg.png" group-title="INFANTILES", 91.1 | Cartoonito
-http://45.166.93.74:4444/play/a1br/index.m3u8
+http://45.186.106.194:9999/play/a01o/index.m3u8
 #EXTINF:-1 tvg-id="USA | Tooncast" tvg-name="USA | Tooncast" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Logo_de_Tooncast.svg/250px-Logo_de_Tooncast.svg.png" group-title="INFANTILES", 92 | Tooncast
 http://38.7.101.90:8000/play/a1ke/index.m3u8
 #EXTINF:-1 tvg-id="USA | Dios TV Kids" tvg-name="USA | Dios TV Kids" tvg-logo="https://www.diosteve.org/wp-content/uploads/2022/04/235403078_2666022853698120_5407670730821234601_n-PhotoRoom-150x150.png" group-title="INFANTILES", 94 | Dios TV Kids
